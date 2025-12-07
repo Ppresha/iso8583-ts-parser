@@ -1,0 +1,26 @@
+{
+    "name": "iso8583-ts-parser",
+    "version": "0.1.0",
+    "description": "A tiny TypeScript ISO 8583 parser for educational and fintech prototyping use.",
+    "main": "dist/index.js",
+    "scripts": {
+      "build": "tsc",
+      "start": "ts-node src/index.ts",
+      "dev": "ts-node src/index.ts"
+    },
+    "keywords": [
+      "iso8583",
+      "fintech",
+      "payments",
+      "typescript",
+      "parser"
+    ],
+    "author": "Paul Presha",
+    "license": "MIT",
+    "devDependencies": {
+      "@types/node": "^22.0.0",
+      "ts-node": "^10.9.2",
+      "typescript": "^5.5.0"
+    }
+  }
+  
